@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "event": "Your World 2026",
+  "enabled": true,
+  "status": "approved_launch_snapshot",
+  "starts_at": "2026-12-11T00:00:00+03:00",
+  "ends_at_exclusive": "2027-01-15T00:00:00+03:00",
+  "data_path": "recap-2026.json",
+  "timezone": "Europe/Moscow",
+  "final_snapshot_required": false
+}
