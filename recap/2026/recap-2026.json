@@ -1,0 +1,1317 @@
+{
+  "schema": 1,
+  "event": "Your World 2026",
+  "status": "approved_launch_snapshot",
+  "snapshot_at_msk": "2026-12-11T20:54:18.655609+03:00",
+  "reference_opening_msk": "2026-10-27T17:00:00+03:00",
+  "coverage": {
+    "counters": "lifetime_saved_world_profile_may_include_preopening",
+    "play_time": "nominal_ticks_includes_afk",
+    "distance": "selected_nonoverlap_lower_bound",
+    "achievements": "completed_vanilla_since_opening_excluding_recipes_and_roots",
+    "rank": "all_saved_profiles_with_known_metric_including_staff_and_unresolved; only_named_top5_public",
+    "identity": "approved_editorial_archetype_not_role_or_personality"
+  },
+  "players": {
+    "tank_2228": {
+      "nickname": "TANK_2228",
+      "play_time_seconds": 337127.35,
+      "play_time_includes_afk": true,
+      "distance_km_lower_bound": 260.85045,
+      "blocks_mined": 22535,
+      "items_crafted": 11167,
+      "mob_kills": 852,
+      "vanilla_achievements": 31,
+      "biome_criteria_count": 41,
+      "diamond_ore_blocks_mined": 10,
+      "boss_kills": {},
+      "archetype": {
+        "primary": "Первопроходец",
+        "weights_percent": {
+          "Первопроходец": 31,
+          "Искатель приключений": 31,
+          "Промышленник": 21,
+          "Мастер ремесла": 17
+        },
+        "palette": [
+          "#071f27",
+          "#147f83",
+          "#b0f5c5"
+        ],
+        "shape": "orbit"
+      },
+      "narrative": "Твой счётчик времени — самый большой в сохранённой статистике. За ним — сотни километров пути, добыча ресурсов и 41 выполненный критерий исследования биомов.",
+      "achievement_memories": [
+        {
+          "kind": "first_saved_season_achievement",
+          "date": "2026-10-30",
+          "title": "Каменные инструменты",
+          "id": "minecraft:story/upgrade_tools"
+        },
+        {
+          "kind": "rare_achievement",
+          "date": "2026-11-16",
+          "title": "Череп визер-скелета",
+          "id": "minecraft:nether/get_wither_skull"
+        },
+        {
+          "kind": "rare_achievement",
+          "date": "2026-11-16",
+          "title": "Варка зелья",
+          "id": "minecraft:nether/brew_potion"
+        },
+        {
+          "kind": "saved_achievement",
+          "date": "2026-12-09",
+          "title": "Алмазная броня",
+          "id": "minecraft:story/shiny_gear"
+        }
+      ],
+      "time_rank": {
+        "place": 1,
+        "cohort_size": 27
+      },
+      "category_ranks": {
+        "play_time_seconds": {
+          "place": 1,
+          "cohort_size": 27
+        },
+        "distance_km_lower_bound": {
+          "place": 1,
+          "cohort_size": 26
+        },
+        "blocks_mined": {
+          "place": 2,
+          "cohort_size": 21
+        },
+        "items_crafted": {
+          "place": 4,
+          "cohort_size": 17
+        },
+        "mob_kills": {
+          "place": 2,
+          "cohort_size": 21
+        },
+        "vanilla_achievements": {
+          "place": 1,
+          "cohort_size": 27
+        }
+      }
+    },
+    "rafny": {
+      "nickname": "Rafny",
+      "play_time_seconds": 289124.75,
+      "play_time_includes_afk": true,
+      "distance_km_lower_bound": 223.0614,
+      "blocks_mined": 45895,
+      "items_crafted": 36102,
+      "mob_kills": 920,
+      "vanilla_achievements": 31,
+      "biome_criteria_count": 29,
+      "diamond_ore_blocks_mined": 43,
+      "boss_kills": {},
+      "archetype": {
+        "primary": "Промышленник",
+        "weights_percent": {
+          "Промышленник": 26,
+          "Мастер ремесла": 26,
+          "Искатель приключений": 25,
+          "Первопроходец": 23
+        },
+        "palette": [
+          "#101c30",
+          "#526f9d",
+          "#c8dff7"
+        ],
+        "shape": "blocks"
+      },
+      "narrative": "Ты возглавил сохранённую статистику добычи блоков и изготовления предметов. В твоей истории есть и незеритовая броня, и звание героя деревни.",
+      "achievement_memories": [
+        {
+          "kind": "first_saved_season_achievement",
+          "date": "2026-11-28",
+          "title": "Каменные инструменты",
+          "id": "minecraft:story/upgrade_tools"
+        },
+        {
+          "kind": "rare_achievement",
+          "date": "2026-11-28",
+          "title": "Аксолотль в ведре",
+          "id": "minecraft:husbandry/axolotl_in_a_bucket"
+        },
+        {
+          "kind": "rare_achievement",
+          "date": "2026-12-01",
+          "title": "Светящаяся табличка",
+          "id": "minecraft:husbandry/make_a_sign_glow"
+        },
+        {
+          "kind": "rare_achievement",
+          "date": "2026-12-06",
+          "title": "Незеритовая броня",
+          "id": "minecraft:nether/netherite_armor"
+        }
+      ],
+      "time_rank": {
+        "place": 2,
+        "cohort_size": 27
+      },
+      "category_ranks": {
+        "play_time_seconds": {
+          "place": 2,
+          "cohort_size": 27
+        },
+        "distance_km_lower_bound": {
+          "place": 3,
+          "cohort_size": 26
+        },
+        "blocks_mined": {
+          "place": 1,
+          "cohort_size": 21
+        },
+        "items_crafted": {
+          "place": 1,
+          "cohort_size": 17
+        },
+        "mob_kills": {
+          "place": 1,
+          "cohort_size": 21
+        },
+        "vanilla_achievements": {
+          "place": 1,
+          "cohort_size": 27
+        }
+      }
+    },
+    "dud36": {
+      "nickname": "DUD36",
+      "play_time_seconds": 287166.65,
+      "play_time_includes_afk": true,
+      "distance_km_lower_bound": 225.68825,
+      "blocks_mined": 21350,
+      "items_crafted": 10769,
+      "mob_kills": 704,
+      "vanilla_achievements": 28,
+      "biome_criteria_count": 34,
+      "diamond_ore_blocks_mined": 112,
+      "boss_kills": {},
+      "archetype": {
+        "primary": "Первопроходец",
+        "weights_percent": {
+          "Первопроходец": 30,
+          "Искатель приключений": 29,
+          "Промышленник": 24,
+          "Мастер ремесла": 17
+        },
+        "palette": [
+          "#071f27",
+          "#147f83",
+          "#b0f5c5"
+        ],
+        "shape": "orbit"
+      },
+      "narrative": "Больше 21 тысячи добытых блоков и свыше 225 учтённых километров. Среди сохранённых достижений — добыча в бастионе.",
+      "achievement_memories": [
+        {
+          "kind": "first_saved_season_achievement",
+          "date": "2026-10-27",
+          "title": "Каменные инструменты",
+          "id": "minecraft:story/upgrade_tools"
+        },
+        {
+          "kind": "rare_achievement",
+          "date": "2026-11-03",
+          "title": "Возвращение огненного шара гасту",
+          "id": "minecraft:nether/return_to_sender"
+        },
+        {
+          "kind": "rare_achievement",
+          "date": "2026-12-02",
+          "title": "Добыча в бастионе",
+          "id": "minecraft:nether/loot_bastion"
+        },
+        {
+          "kind": "saved_achievement",
+          "date": "2026-12-03",
+          "title": "Разведение животных",
+          "id": "minecraft:husbandry/breed_an_animal"
+        }
+      ],
+      "time_rank": {
+        "place": 3,
+        "cohort_size": 27
+      },
+      "category_ranks": {
+        "play_time_seconds": {
+          "place": 3,
+          "cohort_size": 27
+        },
+        "distance_km_lower_bound": {
+          "place": 2,
+          "cohort_size": 26
+        },
+        "blocks_mined": {
+          "place": 3,
+          "cohort_size": 21
+        },
+        "items_crafted": {
+          "place": 5,
+          "cohort_size": 17
+        },
+        "mob_kills": {
+          "place": 3,
+          "cohort_size": 21
+        },
+        "vanilla_achievements": {
+          "place": 3,
+          "cohort_size": 27
+        }
+      }
+    },
+    "krean_seavladika": {
+      "nickname": "Krean_SeaVladika",
+      "play_time_seconds": 270325.2,
+      "play_time_includes_afk": true,
+      "distance_km_lower_bound": 78.15181,
+      "blocks_mined": 476,
+      "items_crafted": 780,
+      "mob_kills": 645,
+      "vanilla_achievements": 28,
+      "biome_criteria_count": 31,
+      "diamond_ore_blocks_mined": 1,
+      "boss_kills": {
+        "minecraft:ender_dragon": 1
+      },
+      "archetype": {
+        "primary": "Искатель приключений",
+        "weights_percent": {
+          "Искатель приключений": 50,
+          "Первопроходец": 38,
+          "Мастер ремесла": 8,
+          "Промышленник": 4
+        },
+        "palette": [
+          "#25121d",
+          "#9f334d",
+          "#ffb18a"
+        ],
+        "shape": "shield"
+      },
+      "narrative": "В твоём профиле сохранилась победа над драконом Края — единственная запись такого убийства в этой выгрузке. В истории достижений есть и незеритовая мотыга, и создание железного голема.",
+      "achievement_memories": [
+        {
+          "kind": "first_saved_season_achievement",
+          "date": "2026-10-31",
+          "title": "Посадка семян",
+          "id": "minecraft:husbandry/plant_seed"
+        },
+        {
+          "kind": "rare_achievement",
+          "date": "2026-10-31",
+          "title": "Незеритовая мотыга",
+          "id": "minecraft:husbandry/obtain_netherite_hoe"
+        },
+        {
+          "kind": "rare_achievement",
+          "date": "2026-11-13",
+          "title": "Победа над драконом Края",
+          "id": "minecraft:end/kill_dragon"
+        },
+        {
+          "kind": "rare_achievement",
+          "date": "2026-12-01",
+          "title": "Создание железного голема",
+          "id": "minecraft:adventure/summon_iron_golem"
+        }
+      ],
+      "time_rank": {
+        "place": 4,
+        "cohort_size": 27
+      },
+      "category_ranks": {
+        "play_time_seconds": {
+          "place": 4,
+          "cohort_size": 27
+        },
+        "mob_kills": {
+          "place": 4,
+          "cohort_size": 21
+        },
+        "vanilla_achievements": {
+          "place": 3,
+          "cohort_size": 27
+        }
+      }
+    },
+    "astrostbit": {
+      "nickname": "AstroSTBit",
+      "play_time_seconds": 212975.4,
+      "play_time_includes_afk": true,
+      "distance_km_lower_bound": 73.32278,
+      "blocks_mined": 472,
+      "items_crafted": 167,
+      "mob_kills": 92,
+      "vanilla_achievements": 13,
+      "biome_criteria_count": 24,
+      "diamond_ore_blocks_mined": 0,
+      "boss_kills": {},
+      "archetype": {
+        "primary": "Первопроходец",
+        "weights_percent": {
+          "Первопроходец": 51,
+          "Искатель приключений": 37,
+          "Промышленник": 6,
+          "Мастер ремесла": 6
+        },
+        "palette": [
+          "#071f27",
+          "#147f83",
+          "#b0f5c5"
+        ],
+        "shape": "orbit"
+      },
+      "narrative": "Почти 60 часов по игровому счётчику и 24 критерия исследования биомов. В достижениях сохранились победа над капитаном разбойников и посадка семян.",
+      "achievement_memories": [
+        {
+          "kind": "first_saved_season_achievement",
+          "date": "2026-11-21",
+          "title": "Победа над враждебным существом (достижение)",
+          "id": "minecraft:adventure/kill_a_mob"
+        },
+        {
+          "kind": "saved_achievement",
+          "date": "2026-11-29",
+          "title": "Посадка семян",
+          "id": "minecraft:husbandry/plant_seed"
+        }
+      ],
+      "time_rank": {
+        "place": 5,
+        "cohort_size": 27
+      },
+      "category_ranks": {
+        "play_time_seconds": {
+          "place": 5,
+          "cohort_size": 27
+        }
+      }
+    },
+    "mrgudwich": {
+      "nickname": "MrGudwich",
+      "play_time_seconds": 156773.1,
+      "play_time_includes_afk": true,
+      "distance_km_lower_bound": 151.70568,
+      "blocks_mined": 15832,
+      "items_crafted": 14424,
+      "mob_kills": 264,
+      "vanilla_achievements": 18,
+      "biome_criteria_count": 27,
+      "diamond_ore_blocks_mined": 2,
+      "boss_kills": {},
+      "archetype": {
+        "primary": "Первопроходец",
+        "weights_percent": {
+          "Первопроходец": 30,
+          "Мастер ремесла": 24,
+          "Искатель приключений": 24,
+          "Промышленник": 22
+        },
+        "palette": [
+          "#071f27",
+          "#147f83",
+          "#b0f5c5"
+        ],
+        "shape": "orbit"
+      },
+      "narrative": "Ты добывал ресурсы, изготавливал предметы и торговал с жителями. Только изготовленных предметов — больше 14 тысяч.",
+      "achievement_memories": [
+        {
+          "kind": "first_saved_season_achievement",
+          "date": "2026-10-27",
+          "title": "Выплавка железа",
+          "id": "minecraft:story/smelt_iron"
+        },
+        {
+          "kind": "saved_achievement",
+          "date": "2026-12-06",
+          "title": "Торговля с жителем",
+          "id": "minecraft:adventure/trade"
+        }
+      ],
+      "time_rank": null,
+      "category_ranks": {
+        "distance_km_lower_bound": {
+          "place": 4,
+          "cohort_size": 26
+        },
+        "blocks_mined": {
+          "place": 5,
+          "cohort_size": 21
+        },
+        "items_crafted": {
+          "place": 3,
+          "cohort_size": 17
+        }
+      }
+    },
+    "koqpesmolokom": {
+      "nickname": "KoqpeSMolokom",
+      "play_time_seconds": 137875.1,
+      "play_time_includes_afk": true,
+      "distance_km_lower_bound": 101.46223,
+      "blocks_mined": 7265,
+      "items_crafted": 3575,
+      "mob_kills": 168,
+      "vanilla_achievements": 18,
+      "biome_criteria_count": 17,
+      "diamond_ore_blocks_mined": 5,
+      "boss_kills": {},
+      "archetype": {
+        "primary": "Первопроходец",
+        "weights_percent": {
+          "Первопроходец": 32,
+          "Искатель приключений": 28,
+          "Промышленник": 24,
+          "Мастер ремесла": 16
+        },
+        "palette": [
+          "#071f27",
+          "#147f83",
+          "#b0f5c5"
+        ],
+        "shape": "orbit"
+      },
+      "narrative": "За твоим профилем — более 100 учтённых километров, тысячи добытых блоков и достижение за получение плачущего обсидиана.",
+      "achievement_memories": [
+        {
+          "kind": "first_saved_season_achievement",
+          "date": "2026-11-28",
+          "title": "Каменные инструменты",
+          "id": "minecraft:story/upgrade_tools"
+        },
+        {
+          "kind": "saved_achievement",
+          "date": "2026-12-09",
+          "title": "Плачущий обсидиан",
+          "id": "minecraft:nether/obtain_crying_obsidian"
+        }
+      ],
+      "time_rank": null,
+      "category_ranks": {
+        "distance_km_lower_bound": {
+          "place": 5,
+          "cohort_size": 26
+        }
+      }
+    },
+    "smailts": {
+      "nickname": "SmailTS",
+      "play_time_seconds": 66612.85,
+      "play_time_includes_afk": true,
+      "distance_km_lower_bound": 68.65566,
+      "blocks_mined": 19745,
+      "items_crafted": 14530,
+      "mob_kills": 390,
+      "vanilla_achievements": 26,
+      "biome_criteria_count": 24,
+      "diamond_ore_blocks_mined": 259,
+      "boss_kills": {},
+      "archetype": {
+        "primary": "Искатель приключений",
+        "weights_percent": {
+          "Искатель приключений": 28,
+          "Промышленник": 26,
+          "Первопроходец": 23,
+          "Мастер ремесла": 23
+        },
+        "palette": [
+          "#25121d",
+          "#9f334d",
+          "#ffb18a"
+        ],
+        "shape": "shield"
+      },
+      "narrative": "Ты добыл 259 блоков алмазной руды и освоил варку зелий. Почти 20 тысяч добытых блоков делают эту историю особенно насыщенной.",
+      "achievement_memories": [
+        {
+          "kind": "first_saved_season_achievement",
+          "date": "2026-12-03",
+          "title": "Каменные инструменты",
+          "id": "minecraft:story/upgrade_tools"
+        },
+        {
+          "kind": "rare_achievement",
+          "date": "2026-12-05",
+          "title": "Отвлечение пиглина",
+          "id": "minecraft:nether/distract_piglin"
+        },
+        {
+          "kind": "rare_achievement",
+          "date": "2026-12-10",
+          "title": "Варка зелья",
+          "id": "minecraft:nether/brew_potion"
+        }
+      ],
+      "time_rank": null,
+      "category_ranks": {
+        "blocks_mined": {
+          "place": 4,
+          "cohort_size": 21
+        },
+        "items_crafted": {
+          "place": 2,
+          "cohort_size": 17
+        },
+        "mob_kills": {
+          "place": 5,
+          "cohort_size": 21
+        },
+        "vanilla_achievements": {
+          "place": 5,
+          "cohort_size": 27
+        }
+      }
+    },
+    "darkv0lt": {
+      "nickname": "DarkV0lt",
+      "play_time_seconds": 59653.75,
+      "play_time_includes_afk": true,
+      "distance_km_lower_bound": 52.24099,
+      "blocks_mined": 4831,
+      "items_crafted": 2965,
+      "mob_kills": 206,
+      "vanilla_achievements": 19,
+      "biome_criteria_count": 21,
+      "diamond_ore_blocks_mined": 39,
+      "boss_kills": {},
+      "archetype": {
+        "primary": "Искатель приключений",
+        "weights_percent": {
+          "Искатель приключений": 34,
+          "Первопроходец": 32,
+          "Промышленник": 18,
+          "Мастер ремесла": 16
+        },
+        "palette": [
+          "#25121d",
+          "#9f334d",
+          "#ffb18a"
+        ],
+        "shape": "shield"
+      },
+      "narrative": "В твоей коллекции 19 достижений Minecraft, включая звание героя деревни. Сохранились и добыча ресурсов, и десятки километров пути.",
+      "achievement_memories": [
+        {
+          "kind": "first_saved_season_achievement",
+          "date": "2026-11-03",
+          "title": "Выплавка железа",
+          "id": "minecraft:story/smelt_iron"
+        },
+        {
+          "kind": "rare_achievement",
+          "date": "2026-11-25",
+          "title": "Герой деревни",
+          "id": "minecraft:adventure/hero_of_the_village"
+        },
+        {
+          "kind": "saved_achievement",
+          "date": "2026-12-09",
+          "title": "Получение обсидиана",
+          "id": "minecraft:story/form_obsidian"
+        }
+      ],
+      "time_rank": null,
+      "category_ranks": {}
+    },
+    "arval4ik": {
+      "nickname": "arval4ik",
+      "play_time_seconds": 44665.75,
+      "play_time_includes_afk": true,
+      "distance_km_lower_bound": 21.84103,
+      "blocks_mined": 8,
+      "items_crafted": null,
+      "mob_kills": 139,
+      "vanilla_achievements": 8,
+      "biome_criteria_count": 18,
+      "diamond_ore_blocks_mined": 0,
+      "boss_kills": {},
+      "archetype": {
+        "primary": "Первопроходец",
+        "weights_percent": {
+          "Первопроходец": 50,
+          "Искатель приключений": 49,
+          "Промышленник": 1
+        },
+        "palette": [
+          "#071f27",
+          "#147f83",
+          "#b0f5c5"
+        ],
+        "shape": "orbit"
+      },
+      "narrative": "Рыболовная удочка стала самым часто использованным инструментом в сохранённых счётчиках. Среди достижений есть получение элитр и вход в Нижний мир.",
+      "achievement_memories": [
+        {
+          "kind": "first_saved_season_achievement",
+          "date": "2026-11-03",
+          "title": "Каменные инструменты",
+          "id": "minecraft:story/upgrade_tools"
+        },
+        {
+          "kind": "saved_achievement",
+          "date": "2026-11-14",
+          "title": "Вход в Нижний мир",
+          "id": "minecraft:story/enter_the_nether"
+        }
+      ],
+      "time_rank": null,
+      "category_ranks": {}
+    },
+    "doctormarky": {
+      "nickname": "Doctormarky",
+      "play_time_seconds": 38758.35,
+      "play_time_includes_afk": true,
+      "distance_km_lower_bound": 25.61547,
+      "blocks_mined": 368,
+      "items_crafted": 578,
+      "mob_kills": 92,
+      "vanilla_achievements": 8,
+      "biome_criteria_count": 9,
+      "diamond_ore_blocks_mined": 3,
+      "boss_kills": {},
+      "archetype": {
+        "primary": "Искатель приключений",
+        "weights_percent": {
+          "Искатель приключений": 38,
+          "Первопроходец": 37,
+          "Промышленник": 13,
+          "Мастер ремесла": 12
+        },
+        "palette": [
+          "#25121d",
+          "#9f334d",
+          "#ffb18a"
+        ],
+        "shape": "shield"
+      },
+      "narrative": "Каменные инструменты, рыбалка и более 25 учтённых километров — так выглядит часть твоего пути, которую сохранил мир.",
+      "achievement_memories": [
+        {
+          "kind": "first_saved_season_achievement",
+          "date": "2026-11-07",
+          "title": "Каменные инструменты",
+          "id": "minecraft:story/upgrade_tools"
+        },
+        {
+          "kind": "saved_achievement",
+          "date": "2026-11-19",
+          "title": "Рыбалка",
+          "id": "minecraft:husbandry/fishy_business"
+        }
+      ],
+      "time_rank": null,
+      "category_ranks": {}
+    },
+    "dower": {
+      "nickname": "DOWER",
+      "play_time_seconds": 36747.05,
+      "play_time_includes_afk": true,
+      "distance_km_lower_bound": 41.27861,
+      "blocks_mined": 5780,
+      "items_crafted": 2638,
+      "mob_kills": 116,
+      "vanilla_achievements": 12,
+      "biome_criteria_count": 10,
+      "diamond_ore_blocks_mined": 7,
+      "boss_kills": {},
+      "archetype": {
+        "primary": "Искатель приключений",
+        "weights_percent": {
+          "Искатель приключений": 31,
+          "Первопроходец": 30,
+          "Промышленник": 21,
+          "Мастер ремесла": 18
+        },
+        "palette": [
+          "#25121d",
+          "#9f334d",
+          "#ffb18a"
+        ],
+        "shape": "shield"
+      },
+      "narrative": "Ты добыл почти шесть тысяч блоков. Среди сохранённых достижений есть посадка семян — ещё один момент твоего развития.",
+      "achievement_memories": [
+        {
+          "kind": "first_saved_season_achievement",
+          "date": "2026-11-24",
+          "title": "Каменные инструменты",
+          "id": "minecraft:story/upgrade_tools"
+        },
+        {
+          "kind": "saved_achievement",
+          "date": "2026-12-03",
+          "title": "Посадка семян",
+          "id": "minecraft:husbandry/plant_seed"
+        }
+      ],
+      "time_rank": null,
+      "category_ranks": {}
+    },
+    "nikaya": {
+      "nickname": "nikaya",
+      "play_time_seconds": 33484.0,
+      "play_time_includes_afk": true,
+      "distance_km_lower_bound": 12.44428,
+      "blocks_mined": 385,
+      "items_crafted": 368,
+      "mob_kills": 42,
+      "vanilla_achievements": 14,
+      "biome_criteria_count": 17,
+      "diamond_ore_blocks_mined": 0,
+      "boss_kills": {},
+      "archetype": {
+        "primary": "Искатель приключений",
+        "weights_percent": {
+          "Искатель приключений": 41,
+          "Первопроходец": 40,
+          "Мастер ремесла": 10,
+          "Промышленник": 9
+        },
+        "palette": [
+          "#25121d",
+          "#9f334d",
+          "#ffb18a"
+        ],
+        "shape": "shield"
+      },
+      "narrative": "Твоя история дошла до получения элитр и незеритовой мотыги. За это время сохранилось 14 настоящих достижений Minecraft.",
+      "achievement_memories": [
+        {
+          "kind": "first_saved_season_achievement",
+          "date": "2026-11-16",
+          "title": "Каменные инструменты",
+          "id": "minecraft:story/upgrade_tools"
+        },
+        {
+          "kind": "rare_achievement",
+          "date": "2026-11-23",
+          "title": "Незеритовая мотыга",
+          "id": "minecraft:husbandry/obtain_netherite_hoe"
+        },
+        {
+          "kind": "saved_achievement",
+          "date": "2026-12-01",
+          "title": "Получение элитр",
+          "id": "minecraft:end/elytra"
+        }
+      ],
+      "time_rank": null,
+      "category_ranks": {}
+    },
+    "soron": {
+      "nickname": "Soron",
+      "play_time_seconds": 22823.75,
+      "play_time_includes_afk": true,
+      "distance_km_lower_bound": 24.59062,
+      "blocks_mined": 2103,
+      "items_crafted": 421,
+      "mob_kills": 27,
+      "vanilla_achievements": 10,
+      "biome_criteria_count": 10,
+      "diamond_ore_blocks_mined": 4,
+      "boss_kills": {},
+      "archetype": {
+        "primary": "Первопроходец",
+        "weights_percent": {
+          "Первопроходец": 36,
+          "Искатель приключений": 32,
+          "Промышленник": 22,
+          "Мастер ремесла": 10
+        },
+        "palette": [
+          "#071f27",
+          "#147f83",
+          "#b0f5c5"
+        ],
+        "shape": "orbit"
+      },
+      "narrative": "Больше двух тысяч добытых блоков, вход в Нижний мир и рыбалка — разные главы одного путешествия.",
+      "achievement_memories": [
+        {
+          "kind": "first_saved_season_achievement",
+          "date": "2026-11-28",
+          "title": "Каменные инструменты",
+          "id": "minecraft:story/upgrade_tools"
+        },
+        {
+          "kind": "saved_achievement",
+          "date": "2026-11-30",
+          "title": "Рыбалка",
+          "id": "minecraft:husbandry/fishy_business"
+        }
+      ],
+      "time_rank": null,
+      "category_ranks": {}
+    },
+    "kagehime777": {
+      "nickname": "KageHime777",
+      "play_time_seconds": 8675.7,
+      "play_time_includes_afk": true,
+      "distance_km_lower_bound": 3.15351,
+      "blocks_mined": 11,
+      "items_crafted": null,
+      "mob_kills": 5,
+      "vanilla_achievements": 2,
+      "biome_criteria_count": 6,
+      "diamond_ore_blocks_mined": 0,
+      "boss_kills": {},
+      "archetype": {
+        "primary": "Первопроходец",
+        "weights_percent": {
+          "Первопроходец": 59,
+          "Искатель приключений": 39,
+          "Промышленник": 2
+        },
+        "palette": [
+          "#071f27",
+          "#147f83",
+          "#b0f5c5"
+        ],
+        "shape": "orbit"
+      },
+      "narrative": "Каменные инструменты и победа над враждебным существом остались в истории твоего профиля. Это только первые страницы сохранённого пути.",
+      "achievement_memories": [
+        {
+          "kind": "first_saved_season_achievement",
+          "date": "2026-11-13",
+          "title": "Каменные инструменты",
+          "id": "minecraft:story/upgrade_tools"
+        },
+        {
+          "kind": "saved_achievement",
+          "date": "2026-11-13",
+          "title": "Победа над враждебным существом (достижение)",
+          "id": "minecraft:adventure/kill_a_mob"
+        }
+      ],
+      "time_rank": null,
+      "category_ranks": {}
+    },
+    "adspack": {
+      "nickname": "Adspack",
+      "play_time_seconds": 7510.9,
+      "play_time_includes_afk": true,
+      "distance_km_lower_bound": 9.07728,
+      "blocks_mined": 1883,
+      "items_crafted": 374,
+      "mob_kills": 14,
+      "vanilla_achievements": 5,
+      "biome_criteria_count": 9,
+      "diamond_ore_blocks_mined": 0,
+      "boss_kills": {},
+      "archetype": {
+        "primary": "Первопроходец",
+        "weights_percent": {
+          "Первопроходец": 36,
+          "Искатель приключений": 29,
+          "Промышленник": 23,
+          "Мастер ремесла": 12
+        },
+        "palette": [
+          "#071f27",
+          "#147f83",
+          "#b0f5c5"
+        ],
+        "shape": "orbit"
+      },
+      "narrative": "В сохранённых счётчиках — почти две тысячи добытых блоков и достижение за вход в Нижний мир. Даже короткий отрезок может быть насыщенным.",
+      "achievement_memories": [
+        {
+          "kind": "first_saved_season_achievement",
+          "date": "2026-11-28",
+          "title": "Каменные инструменты",
+          "id": "minecraft:story/upgrade_tools"
+        },
+        {
+          "kind": "saved_achievement",
+          "date": "2026-11-28",
+          "title": "Сон в кровати",
+          "id": "minecraft:adventure/sleep_in_bed"
+        }
+      ],
+      "time_rank": null,
+      "category_ranks": {}
+    },
+    "greyrook": {
+      "nickname": "GreyRook",
+      "play_time_seconds": 7275.8,
+      "play_time_includes_afk": true,
+      "distance_km_lower_bound": 3.39147,
+      "blocks_mined": 151,
+      "items_crafted": 32,
+      "mob_kills": 12,
+      "vanilla_achievements": 6,
+      "biome_criteria_count": 7,
+      "diamond_ore_blocks_mined": 0,
+      "boss_kills": {},
+      "archetype": {
+        "primary": "Искатель приключений",
+        "weights_percent": {
+          "Искатель приключений": 43,
+          "Первопроходец": 41,
+          "Промышленник": 11,
+          "Мастер ремесла": 5
+        },
+        "palette": [
+          "#25121d",
+          "#9f334d",
+          "#ffb18a"
+        ],
+        "shape": "shield"
+      },
+      "narrative": "За твоим профилем — добыча ресурсов, выплавка железа и шесть достижений Minecraft. Твоя история уже начала складываться.",
+      "achievement_memories": [
+        {
+          "kind": "first_saved_season_achievement",
+          "date": "2026-12-09",
+          "title": "Каменные инструменты",
+          "id": "minecraft:story/upgrade_tools"
+        },
+        {
+          "kind": "saved_achievement",
+          "date": "2026-12-09",
+          "title": "Добыча камня",
+          "id": "minecraft:story/mine_stone"
+        }
+      ],
+      "time_rank": null,
+      "category_ranks": {}
+    },
+    "kagehim": {
+      "nickname": "KageHim",
+      "play_time_seconds": 4110.05,
+      "play_time_includes_afk": true,
+      "distance_km_lower_bound": 3.62817,
+      "blocks_mined": 9,
+      "items_crafted": null,
+      "mob_kills": null,
+      "vanilla_achievements": 4,
+      "biome_criteria_count": 13,
+      "diamond_ore_blocks_mined": 0,
+      "boss_kills": null,
+      "archetype": {
+        "primary": "Искатель приключений",
+        "weights_percent": {
+          "Искатель приключений": 54,
+          "Первопроходец": 45,
+          "Промышленник": 1
+        },
+        "palette": [
+          "#25121d",
+          "#9f334d",
+          "#ffb18a"
+        ],
+        "shape": "shield"
+      },
+      "narrative": "В сохранённых достижениях — каменные инструменты, сон в кровати и выстрел из лука. В профиле отмечены 13 критериев исследования биомов.",
+      "achievement_memories": [
+        {
+          "kind": "first_saved_season_achievement",
+          "date": "2026-11-28",
+          "title": "Каменные инструменты",
+          "id": "minecraft:story/upgrade_tools"
+        },
+        {
+          "kind": "saved_achievement",
+          "date": "2026-11-28",
+          "title": "Выстрел из лука",
+          "id": "minecraft:adventure/shoot_arrow"
+        }
+      ],
+      "time_rank": null,
+      "category_ranks": {}
+    },
+    "fortex": {
+      "nickname": "Fortex",
+      "play_time_seconds": 3906.95,
+      "play_time_includes_afk": true,
+      "distance_km_lower_bound": 3.69122,
+      "blocks_mined": 26,
+      "items_crafted": 73,
+      "mob_kills": 7,
+      "vanilla_achievements": 3,
+      "biome_criteria_count": 8,
+      "diamond_ore_blocks_mined": 0,
+      "boss_kills": {},
+      "archetype": {
+        "primary": "Первопроходец",
+        "weights_percent": {
+          "Первопроходец": 51,
+          "Искатель приключений": 37,
+          "Мастер ремесла": 9,
+          "Промышленник": 3
+        },
+        "palette": [
+          "#071f27",
+          "#147f83",
+          "#b0f5c5"
+        ],
+        "shape": "orbit"
+      },
+      "narrative": "Ты начал с инструментов, а среди сохранённых достижений есть приручение животного. Маленькие шаги тоже становятся частью истории.",
+      "achievement_memories": [
+        {
+          "kind": "first_saved_season_achievement",
+          "date": "2026-11-13",
+          "title": "Каменные инструменты",
+          "id": "minecraft:story/upgrade_tools"
+        },
+        {
+          "kind": "saved_achievement",
+          "date": "2026-11-14",
+          "title": "Приручение животного",
+          "id": "minecraft:husbandry/tame_an_animal"
+        }
+      ],
+      "time_rank": null,
+      "category_ranks": {}
+    },
+    "vikc": {
+      "nickname": "Vikc",
+      "play_time_seconds": 1692.65,
+      "play_time_includes_afk": true,
+      "distance_km_lower_bound": 2.82003,
+      "blocks_mined": null,
+      "items_crafted": null,
+      "mob_kills": null,
+      "vanilla_achievements": 2,
+      "biome_criteria_count": 5,
+      "diamond_ore_blocks_mined": null,
+      "boss_kills": null,
+      "archetype": {
+        "primary": "Новичок",
+        "weights_percent": {},
+        "palette": [
+          "#161d36",
+          "#7268bf",
+          "#e3c9ff"
+        ],
+        "shape": "orbit"
+      },
+      "narrative": "Менее часа по сохранённому счётчику, но уже два достижения Minecraft, включая вход в Нижний мир. Новая глава ещё впереди.",
+      "achievement_memories": [
+        {
+          "kind": "first_saved_season_achievement",
+          "date": "2026-11-28",
+          "title": "Каменные инструменты",
+          "id": "minecraft:story/upgrade_tools"
+        },
+        {
+          "kind": "saved_achievement",
+          "date": "2026-11-28",
+          "title": "Вход в Нижний мир",
+          "id": "minecraft:story/enter_the_nether"
+        }
+      ],
+      "time_rank": null,
+      "category_ranks": {}
+    }
+  },
+  "ranking_policy": {
+    "max_public_entries_per_category": 5,
+    "staff_included": true,
+    "unresolved_profiles": "included_in_aggregate_cohort_only_no_public_identity_or_history",
+    "missing_values": "excluded_from_metric_cohort",
+    "ties": "competition_rank_1_1_3; alphabetical_nickname_for_display_order; maximum_5_public_entries",
+    "unranked_player": "no_rank_scene_for_category",
+    "final_snapshot_required": false
+  },
+  "leaderboards": {
+    "play_time_seconds": {
+      "unit": "seconds",
+      "cohort_size": 27,
+      "entries": [
+        {
+          "place": 1,
+          "nickname": "TANK_2228",
+          "value": 337127.35
+        },
+        {
+          "place": 2,
+          "nickname": "Rafny",
+          "value": 289124.75
+        },
+        {
+          "place": 3,
+          "nickname": "DUD36",
+          "value": 287166.65
+        },
+        {
+          "place": 4,
+          "nickname": "Krean_SeaVladika",
+          "value": 270325.2
+        },
+        {
+          "place": 5,
+          "nickname": "AstroSTBit",
+          "value": 212975.4
+        }
+      ]
+    },
+    "distance_km_lower_bound": {
+      "unit": "km",
+      "cohort_size": 26,
+      "entries": [
+        {
+          "place": 1,
+          "nickname": "TANK_2228",
+          "value": 260.85045
+        },
+        {
+          "place": 2,
+          "nickname": "DUD36",
+          "value": 225.68825
+        },
+        {
+          "place": 3,
+          "nickname": "Rafny",
+          "value": 223.0614
+        },
+        {
+          "place": 4,
+          "nickname": "MrGudwich",
+          "value": 151.70568
+        },
+        {
+          "place": 5,
+          "nickname": "KoqpeSMolokom",
+          "value": 101.46223
+        }
+      ]
+    },
+    "blocks_mined": {
+      "unit": "blocks",
+      "cohort_size": 21,
+      "entries": [
+        {
+          "place": 1,
+          "nickname": "Rafny",
+          "value": 45895
+        },
+        {
+          "place": 2,
+          "nickname": "TANK_2228",
+          "value": 22535
+        },
+        {
+          "place": 3,
+          "nickname": "DUD36",
+          "value": 21350
+        },
+        {
+          "place": 4,
+          "nickname": "SmailTS",
+          "value": 19745
+        },
+        {
+          "place": 5,
+          "nickname": "MrGudwich",
+          "value": 15832
+        }
+      ]
+    },
+    "items_crafted": {
+      "unit": "items",
+      "cohort_size": 17,
+      "entries": [
+        {
+          "place": 1,
+          "nickname": "Rafny",
+          "value": 36102
+        },
+        {
+          "place": 2,
+          "nickname": "SmailTS",
+          "value": 14530
+        },
+        {
+          "place": 3,
+          "nickname": "MrGudwich",
+          "value": 14424
+        },
+        {
+          "place": 4,
+          "nickname": "TANK_2228",
+          "value": 11167
+        },
+        {
+          "place": 5,
+          "nickname": "DUD36",
+          "value": 10769
+        }
+      ]
+    },
+    "mob_kills": {
+      "unit": "entities",
+      "cohort_size": 21,
+      "entries": [
+        {
+          "place": 1,
+          "nickname": "Rafny",
+          "value": 920
+        },
+        {
+          "place": 2,
+          "nickname": "TANK_2228",
+          "value": 852
+        },
+        {
+          "place": 3,
+          "nickname": "DUD36",
+          "value": 704
+        },
+        {
+          "place": 4,
+          "nickname": "Krean_SeaVladika",
+          "value": 645
+        },
+        {
+          "place": 5,
+          "nickname": "SmailTS",
+          "value": 390
+        }
+      ]
+    },
+    "vanilla_achievements": {
+      "unit": "achievements",
+      "cohort_size": 27,
+      "entries": [
+        {
+          "place": 1,
+          "nickname": "Rafny",
+          "value": 31
+        },
+        {
+          "place": 1,
+          "nickname": "TANK_2228",
+          "value": 31
+        },
+        {
+          "place": 3,
+          "nickname": "DUD36",
+          "value": 28
+        },
+        {
+          "place": 3,
+          "nickname": "Krean_SeaVladika",
+          "value": 28
+        },
+        {
+          "place": 5,
+          "nickname": "SmailTS",
+          "value": 26
+        }
+      ]
+    }
+  }
+}
