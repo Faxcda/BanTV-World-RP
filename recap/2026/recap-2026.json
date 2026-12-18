@@ -2,7 +2,7 @@
   "schema": 1,
   "event": "Your World 2026",
   "status": "approved_launch_snapshot",
-  "snapshot_at_msk": "2026-12-11T20:54:18.655609+03:00",
+  "snapshot_at_msk": "2026-12-18T19:08:51+03:00",
   "reference_opening_msk": "2026-10-27T17:00:00+03:00",
   "coverage": {
     "counters": "lifetime_saved_world_profile_may_include_preopening",
@@ -15,12 +15,12 @@
   "players": {
     "tank_2228": {
       "nickname": "TANK_2228",
-      "play_time_seconds": 337127.35,
+      "play_time_seconds": 459530.8,
       "play_time_includes_afk": true,
-      "distance_km_lower_bound": 260.85045,
-      "blocks_mined": 22535,
-      "items_crafted": 11167,
-      "mob_kills": 852,
+      "distance_km_lower_bound": 287.63756,
+      "blocks_mined": 24545,
+      "items_crafted": 13407,
+      "mob_kills": 928,
       "vanilla_achievements": 31,
       "biome_criteria_count": 41,
       "diamond_ore_blocks_mined": 10,
@@ -40,7 +40,7 @@
         ],
         "shape": "orbit"
       },
-      "narrative": "Твой счётчик времени — самый большой в сохранённой статистике. За ним — сотни километров пути, добыча ресурсов и 41 выполненный критерий исследования биомов.",
+      "narrative": "Почти 128 часов по игровому счётчику, свыше 287 учтённых километров и 41 выполненный критерий исследования биомов.",
       "achievement_memories": [
         {
           "kind": "first_saved_season_achievement",
@@ -68,47 +68,47 @@
         }
       ],
       "time_rank": {
-        "place": 1,
-        "cohort_size": 27
+        "place": 2,
+        "cohort_size": 29
       },
       "category_ranks": {
         "play_time_seconds": {
-          "place": 1,
-          "cohort_size": 27
+          "place": 2,
+          "cohort_size": 29
         },
         "distance_km_lower_bound": {
-          "place": 1,
-          "cohort_size": 26
+          "place": 2,
+          "cohort_size": 27
         },
         "blocks_mined": {
-          "place": 2,
-          "cohort_size": 21
+          "place": 3,
+          "cohort_size": 22
         },
         "items_crafted": {
           "place": 4,
-          "cohort_size": 17
+          "cohort_size": 18
         },
         "mob_kills": {
           "place": 2,
-          "cohort_size": 21
+          "cohort_size": 22
         },
         "vanilla_achievements": {
-          "place": 1,
-          "cohort_size": 27
+          "place": 2,
+          "cohort_size": 29
         }
       }
     },
     "rafny": {
       "nickname": "Rafny",
-      "play_time_seconds": 289124.75,
+      "play_time_seconds": 468702.85,
       "play_time_includes_afk": true,
-      "distance_km_lower_bound": 223.0614,
-      "blocks_mined": 45895,
-      "items_crafted": 36102,
-      "mob_kills": 920,
-      "vanilla_achievements": 31,
-      "biome_criteria_count": 29,
-      "diamond_ore_blocks_mined": 43,
+      "distance_km_lower_bound": 369.74106,
+      "blocks_mined": 80990,
+      "items_crafted": 62095,
+      "mob_kills": 1322,
+      "vanilla_achievements": 33,
+      "biome_criteria_count": 34,
+      "diamond_ore_blocks_mined": 45,
       "boss_kills": {},
       "archetype": {
         "primary": "Промышленник",
@@ -125,7 +125,7 @@
         ],
         "shape": "blocks"
       },
-      "narrative": "Ты возглавил сохранённую статистику добычи блоков и изготовления предметов. В твоей истории есть и незеритовая броня, и звание героя деревни.",
+      "narrative": "Ты поднялся на первое место по игровому времени, пройденному пути, добыче и ремеслу. В декабре в истории появилась отделка брони.",
       "achievement_memories": [
         {
           "kind": "first_saved_season_achievement",
@@ -146,51 +146,51 @@
           "id": "minecraft:husbandry/make_a_sign_glow"
         },
         {
-          "kind": "rare_achievement",
-          "date": "2026-12-06",
-          "title": "Незеритовая броня",
-          "id": "minecraft:nether/netherite_armor"
+          "kind": "saved_achievement",
+          "date": "2026-12-16",
+          "title": "Отделка брони",
+          "id": "minecraft:adventure/trim_with_any_armor_pattern"
         }
       ],
       "time_rank": {
-        "place": 2,
-        "cohort_size": 27
+        "place": 1,
+        "cohort_size": 29
       },
       "category_ranks": {
         "play_time_seconds": {
-          "place": 2,
-          "cohort_size": 27
+          "place": 1,
+          "cohort_size": 29
         },
         "distance_km_lower_bound": {
-          "place": 3,
-          "cohort_size": 26
+          "place": 1,
+          "cohort_size": 27
         },
         "blocks_mined": {
           "place": 1,
-          "cohort_size": 21
+          "cohort_size": 22
         },
         "items_crafted": {
           "place": 1,
-          "cohort_size": 17
+          "cohort_size": 18
         },
         "mob_kills": {
           "place": 1,
-          "cohort_size": 21
+          "cohort_size": 22
         },
         "vanilla_achievements": {
           "place": 1,
-          "cohort_size": 27
+          "cohort_size": 29
         }
       }
     },
     "dud36": {
       "nickname": "DUD36",
-      "play_time_seconds": 287166.65,
+      "play_time_seconds": 308531.9,
       "play_time_includes_afk": true,
-      "distance_km_lower_bound": 225.68825,
-      "blocks_mined": 21350,
-      "items_crafted": 10769,
-      "mob_kills": 704,
+      "distance_km_lower_bound": 242.73762,
+      "blocks_mined": 22111,
+      "items_crafted": 10908,
+      "mob_kills": 758,
       "vanilla_achievements": 28,
       "biome_criteria_count": 34,
       "diamond_ore_blocks_mined": 112,
@@ -210,7 +210,7 @@
         ],
         "shape": "orbit"
       },
-      "narrative": "Больше 21 тысячи добытых блоков и свыше 225 учтённых километров. Среди сохранённых достижений — добыча в бастионе.",
+      "narrative": "Больше 22 тысяч добытых блоков и свыше 242 учтённых километров. Среди сохранённых достижений есть добыча в бастионе.",
       "achievement_memories": [
         {
           "kind": "first_saved_season_achievement",
@@ -239,43 +239,43 @@
       ],
       "time_rank": {
         "place": 3,
-        "cohort_size": 27
+        "cohort_size": 29
       },
       "category_ranks": {
         "play_time_seconds": {
           "place": 3,
-          "cohort_size": 27
+          "cohort_size": 29
         },
         "distance_km_lower_bound": {
-          "place": 2,
-          "cohort_size": 26
+          "place": 3,
+          "cohort_size": 27
         },
         "blocks_mined": {
-          "place": 3,
-          "cohort_size": 21
+          "place": 4,
+          "cohort_size": 22
         },
         "items_crafted": {
           "place": 5,
-          "cohort_size": 17
+          "cohort_size": 18
         },
         "mob_kills": {
           "place": 3,
-          "cohort_size": 21
+          "cohort_size": 22
         },
         "vanilla_achievements": {
           "place": 3,
-          "cohort_size": 27
+          "cohort_size": 29
         }
       }
     },
     "krean_seavladika": {
       "nickname": "Krean_SeaVladika",
-      "play_time_seconds": 270325.2,
+      "play_time_seconds": 285913.35,
       "play_time_includes_afk": true,
-      "distance_km_lower_bound": 78.15181,
+      "distance_km_lower_bound": 81.87866,
       "blocks_mined": 476,
       "items_crafted": 780,
-      "mob_kills": 645,
+      "mob_kills": 649,
       "vanilla_achievements": 28,
       "biome_criteria_count": 31,
       "diamond_ore_blocks_mined": 1,
@@ -297,7 +297,7 @@
         ],
         "shape": "shield"
       },
-      "narrative": "В твоём профиле сохранилась победа над драконом Края — единственная запись такого убийства в этой выгрузке. В истории достижений есть и незеритовая мотыга, и создание железного голема.",
+      "narrative": "В твоём профиле сохранилась победа над драконом Края. В истории достижений есть незеритовая мотыга и создание железного голема.",
       "achievement_memories": [
         {
           "kind": "first_saved_season_achievement",
@@ -326,20 +326,32 @@
       ],
       "time_rank": {
         "place": 4,
-        "cohort_size": 27
+        "cohort_size": 29
       },
       "category_ranks": {
         "play_time_seconds": {
           "place": 4,
+          "cohort_size": 29
+        },
+        "distance_km_lower_bound": {
+          "place": 7,
           "cohort_size": 27
+        },
+        "blocks_mined": {
+          "place": 11,
+          "cohort_size": 22
+        },
+        "items_crafted": {
+          "place": 9,
+          "cohort_size": 18
         },
         "mob_kills": {
           "place": 4,
-          "cohort_size": 21
+          "cohort_size": 22
         },
         "vanilla_achievements": {
           "place": 3,
-          "cohort_size": 27
+          "cohort_size": 29
         }
       }
     },
@@ -387,21 +399,41 @@
       ],
       "time_rank": {
         "place": 5,
-        "cohort_size": 27
+        "cohort_size": 29
       },
       "category_ranks": {
         "play_time_seconds": {
           "place": 5,
+          "cohort_size": 29
+        },
+        "distance_km_lower_bound": {
+          "place": 8,
           "cohort_size": 27
+        },
+        "blocks_mined": {
+          "place": 12,
+          "cohort_size": 22
+        },
+        "items_crafted": {
+          "place": 15,
+          "cohort_size": 18
+        },
+        "mob_kills": {
+          "place": 11,
+          "cohort_size": 22
+        },
+        "vanilla_achievements": {
+          "place": 10,
+          "cohort_size": 29
         }
       }
     },
     "mrgudwich": {
       "nickname": "MrGudwich",
-      "play_time_seconds": 156773.1,
+      "play_time_seconds": 157041.95,
       "play_time_includes_afk": true,
-      "distance_km_lower_bound": 151.70568,
-      "blocks_mined": 15832,
+      "distance_km_lower_bound": 152.0647,
+      "blocks_mined": 15834,
       "items_crafted": 14424,
       "mob_kills": 264,
       "vanilla_achievements": 18,
@@ -438,32 +470,47 @@
           "id": "minecraft:adventure/trade"
         }
       ],
-      "time_rank": null,
+      "time_rank": {
+        "place": 6,
+        "cohort_size": 29
+      },
       "category_ranks": {
+        "play_time_seconds": {
+          "place": 6,
+          "cohort_size": 29
+        },
         "distance_km_lower_bound": {
           "place": 4,
-          "cohort_size": 26
+          "cohort_size": 27
         },
         "blocks_mined": {
           "place": 5,
-          "cohort_size": 21
+          "cohort_size": 22
         },
         "items_crafted": {
           "place": 3,
-          "cohort_size": 17
+          "cohort_size": 18
+        },
+        "mob_kills": {
+          "place": 6,
+          "cohort_size": 22
+        },
+        "vanilla_achievements": {
+          "place": 8,
+          "cohort_size": 29
         }
       }
     },
     "koqpesmolokom": {
       "nickname": "KoqpeSMolokom",
-      "play_time_seconds": 137875.1,
+      "play_time_seconds": 153708.6,
       "play_time_includes_afk": true,
-      "distance_km_lower_bound": 101.46223,
-      "blocks_mined": 7265,
-      "items_crafted": 3575,
-      "mob_kills": 168,
-      "vanilla_achievements": 18,
-      "biome_criteria_count": 17,
+      "distance_km_lower_bound": 115.12577,
+      "blocks_mined": 7687,
+      "items_crafted": 3772,
+      "mob_kills": 211,
+      "vanilla_achievements": 20,
+      "biome_criteria_count": 18,
       "diamond_ore_blocks_mined": 5,
       "boss_kills": {},
       "archetype": {
@@ -481,7 +528,7 @@
         ],
         "shape": "orbit"
       },
-      "narrative": "За твоим профилем — более 100 учтённых километров, тысячи добытых блоков и достижение за получение плачущего обсидиана.",
+      "narrative": "За твоим профилем свыше 115 учтённых километров, тысячи добытых блоков и звание героя деревни.",
       "achievement_memories": [
         {
           "kind": "first_saved_season_achievement",
@@ -494,25 +541,60 @@
           "date": "2026-12-09",
           "title": "Плачущий обсидиан",
           "id": "minecraft:nether/obtain_crying_obsidian"
+        },
+        {
+          "kind": "saved_achievement",
+          "date": "2026-12-15",
+          "title": "Алмазная броня",
+          "id": "minecraft:story/shiny_gear"
+        },
+        {
+          "kind": "saved_achievement",
+          "date": "2026-12-15",
+          "title": "Герой деревни",
+          "id": "minecraft:adventure/hero_of_the_village"
         }
       ],
-      "time_rank": null,
+      "time_rank": {
+        "place": 7,
+        "cohort_size": 29
+      },
       "category_ranks": {
+        "play_time_seconds": {
+          "place": 7,
+          "cohort_size": 29
+        },
         "distance_km_lower_bound": {
           "place": 5,
-          "cohort_size": 26
+          "cohort_size": 27
+        },
+        "blocks_mined": {
+          "place": 6,
+          "cohort_size": 22
+        },
+        "items_crafted": {
+          "place": 7,
+          "cohort_size": 18
+        },
+        "mob_kills": {
+          "place": 7,
+          "cohort_size": 22
+        },
+        "vanilla_achievements": {
+          "place": 6,
+          "cohort_size": 29
         }
       }
     },
     "smailts": {
       "nickname": "SmailTS",
-      "play_time_seconds": 66612.85,
+      "play_time_seconds": 90949.4,
       "play_time_includes_afk": true,
-      "distance_km_lower_bound": 68.65566,
-      "blocks_mined": 19745,
-      "items_crafted": 14530,
-      "mob_kills": 390,
-      "vanilla_achievements": 26,
+      "distance_km_lower_bound": 96.42898,
+      "blocks_mined": 33863,
+      "items_crafted": 19385,
+      "mob_kills": 539,
+      "vanilla_achievements": 28,
       "biome_criteria_count": 24,
       "diamond_ore_blocks_mined": 259,
       "boss_kills": {},
@@ -531,7 +613,7 @@
         ],
         "shape": "shield"
       },
-      "narrative": "Ты добыл 259 блоков алмазной руды и освоил варку зелий. Почти 20 тысяч добытых блоков делают эту историю особенно насыщенной.",
+      "narrative": "Больше 33 тысяч добытых блоков и 259 блоков алмазной руды. 18 декабря к достижениям добавилось звание героя деревни.",
       "achievement_memories": [
         {
           "kind": "first_saved_season_achievement",
@@ -550,37 +632,54 @@
           "date": "2026-12-10",
           "title": "Варка зелья",
           "id": "minecraft:nether/brew_potion"
+        },
+        {
+          "kind": "saved_achievement",
+          "date": "2026-12-18",
+          "title": "Герой деревни",
+          "id": "minecraft:adventure/hero_of_the_village"
         }
       ],
-      "time_rank": null,
+      "time_rank": {
+        "place": 8,
+        "cohort_size": 29
+      },
       "category_ranks": {
+        "play_time_seconds": {
+          "place": 8,
+          "cohort_size": 29
+        },
+        "distance_km_lower_bound": {
+          "place": 6,
+          "cohort_size": 27
+        },
         "blocks_mined": {
-          "place": 4,
-          "cohort_size": 21
+          "place": 2,
+          "cohort_size": 22
         },
         "items_crafted": {
           "place": 2,
-          "cohort_size": 17
+          "cohort_size": 18
         },
         "mob_kills": {
           "place": 5,
-          "cohort_size": 21
+          "cohort_size": 22
         },
         "vanilla_achievements": {
-          "place": 5,
-          "cohort_size": 27
+          "place": 3,
+          "cohort_size": 29
         }
       }
     },
     "darkv0lt": {
       "nickname": "DarkV0lt",
-      "play_time_seconds": 59653.75,
+      "play_time_seconds": 72713.6,
       "play_time_includes_afk": true,
-      "distance_km_lower_bound": 52.24099,
-      "blocks_mined": 4831,
-      "items_crafted": 2965,
-      "mob_kills": 206,
-      "vanilla_achievements": 19,
+      "distance_km_lower_bound": 63.14753,
+      "blocks_mined": 5410,
+      "items_crafted": 4069,
+      "mob_kills": 209,
+      "vanilla_achievements": 20,
       "biome_criteria_count": 21,
       "diamond_ore_blocks_mined": 39,
       "boss_kills": {},
@@ -599,7 +698,7 @@
         ],
         "shape": "shield"
       },
-      "narrative": "В твоей коллекции 19 достижений Minecraft, включая звание героя деревни. Сохранились и добыча ресурсов, и десятки километров пути.",
+      "narrative": "В твоей коллекции 20 достижений Minecraft, включая незеритовую броню и звание героя деревни.",
       "achievement_memories": [
         {
           "kind": "first_saved_season_achievement",
@@ -618,10 +717,44 @@
           "date": "2026-12-09",
           "title": "Получение обсидиана",
           "id": "minecraft:story/form_obsidian"
+        },
+        {
+          "kind": "saved_achievement",
+          "date": "2026-12-11",
+          "title": "Незеритовая броня",
+          "id": "minecraft:nether/netherite_armor"
         }
       ],
-      "time_rank": null,
-      "category_ranks": {}
+      "time_rank": {
+        "place": 9,
+        "cohort_size": 29
+      },
+      "category_ranks": {
+        "play_time_seconds": {
+          "place": 9,
+          "cohort_size": 29
+        },
+        "distance_km_lower_bound": {
+          "place": 9,
+          "cohort_size": 27
+        },
+        "blocks_mined": {
+          "place": 8,
+          "cohort_size": 22
+        },
+        "items_crafted": {
+          "place": 6,
+          "cohort_size": 18
+        },
+        "mob_kills": {
+          "place": 8,
+          "cohort_size": 22
+        },
+        "vanilla_achievements": {
+          "place": 6,
+          "cohort_size": 29
+        }
+      }
     },
     "arval4ik": {
       "nickname": "arval4ik",
@@ -664,8 +797,32 @@
           "id": "minecraft:story/enter_the_nether"
         }
       ],
-      "time_rank": null,
-      "category_ranks": {}
+      "time_rank": {
+        "place": 10,
+        "cohort_size": 29
+      },
+      "category_ranks": {
+        "play_time_seconds": {
+          "place": 10,
+          "cohort_size": 29
+        },
+        "distance_km_lower_bound": {
+          "place": 13,
+          "cohort_size": 27
+        },
+        "blocks_mined": {
+          "place": 21,
+          "cohort_size": 22
+        },
+        "mob_kills": {
+          "place": 9,
+          "cohort_size": 22
+        },
+        "vanilla_achievements": {
+          "place": 13,
+          "cohort_size": 29
+        }
+      }
     },
     "doctormarky": {
       "nickname": "Doctormarky",
@@ -709,8 +866,36 @@
           "id": "minecraft:husbandry/fishy_business"
         }
       ],
-      "time_rank": null,
-      "category_ranks": {}
+      "time_rank": {
+        "place": 11,
+        "cohort_size": 29
+      },
+      "category_ranks": {
+        "play_time_seconds": {
+          "place": 11,
+          "cohort_size": 29
+        },
+        "distance_km_lower_bound": {
+          "place": 11,
+          "cohort_size": 27
+        },
+        "blocks_mined": {
+          "place": 15,
+          "cohort_size": 22
+        },
+        "items_crafted": {
+          "place": 10,
+          "cohort_size": 18
+        },
+        "mob_kills": {
+          "place": 11,
+          "cohort_size": 22
+        },
+        "vanilla_achievements": {
+          "place": 13,
+          "cohort_size": 29
+        }
+      }
     },
     "dower": {
       "nickname": "DOWER",
@@ -754,18 +939,46 @@
           "id": "minecraft:husbandry/plant_seed"
         }
       ],
-      "time_rank": null,
-      "category_ranks": {}
+      "time_rank": {
+        "place": 12,
+        "cohort_size": 29
+      },
+      "category_ranks": {
+        "play_time_seconds": {
+          "place": 12,
+          "cohort_size": 29
+        },
+        "distance_km_lower_bound": {
+          "place": 10,
+          "cohort_size": 27
+        },
+        "blocks_mined": {
+          "place": 7,
+          "cohort_size": 22
+        },
+        "items_crafted": {
+          "place": 8,
+          "cohort_size": 18
+        },
+        "mob_kills": {
+          "place": 10,
+          "cohort_size": 22
+        },
+        "vanilla_achievements": {
+          "place": 11,
+          "cohort_size": 29
+        }
+      }
     },
     "nikaya": {
       "nickname": "nikaya",
-      "play_time_seconds": 33484.0,
+      "play_time_seconds": 35977.5,
       "play_time_includes_afk": true,
-      "distance_km_lower_bound": 12.44428,
+      "distance_km_lower_bound": 14.43606,
       "blocks_mined": 385,
       "items_crafted": 368,
       "mob_kills": 42,
-      "vanilla_achievements": 14,
+      "vanilla_achievements": 15,
       "biome_criteria_count": 17,
       "diamond_ore_blocks_mined": 0,
       "boss_kills": {},
@@ -784,7 +997,7 @@
         ],
         "shape": "shield"
       },
-      "narrative": "Твоя история дошла до получения элитр и незеритовой мотыги. За это время сохранилось 14 настоящих достижений Minecraft.",
+      "narrative": "Получение элитр, незеритовая мотыга и светящаяся табличка: теперь в твоей истории 15 достижений Minecraft.",
       "achievement_memories": [
         {
           "kind": "first_saved_season_achievement",
@@ -803,10 +1016,44 @@
           "date": "2026-12-01",
           "title": "Получение элитр",
           "id": "minecraft:end/elytra"
+        },
+        {
+          "kind": "saved_achievement",
+          "date": "2026-12-17",
+          "title": "Светящаяся табличка",
+          "id": "minecraft:husbandry/make_a_sign_glow"
         }
       ],
-      "time_rank": null,
-      "category_ranks": {}
+      "time_rank": {
+        "place": 13,
+        "cohort_size": 29
+      },
+      "category_ranks": {
+        "play_time_seconds": {
+          "place": 13,
+          "cohort_size": 29
+        },
+        "distance_km_lower_bound": {
+          "place": 14,
+          "cohort_size": 27
+        },
+        "blocks_mined": {
+          "place": 14,
+          "cohort_size": 22
+        },
+        "items_crafted": {
+          "place": 13,
+          "cohort_size": 18
+        },
+        "mob_kills": {
+          "place": 13,
+          "cohort_size": 22
+        },
+        "vanilla_achievements": {
+          "place": 9,
+          "cohort_size": 29
+        }
+      }
     },
     "soron": {
       "nickname": "Soron",
@@ -850,8 +1097,36 @@
           "id": "minecraft:husbandry/fishy_business"
         }
       ],
-      "time_rank": null,
-      "category_ranks": {}
+      "time_rank": {
+        "place": 14,
+        "cohort_size": 29
+      },
+      "category_ranks": {
+        "play_time_seconds": {
+          "place": 14,
+          "cohort_size": 29
+        },
+        "distance_km_lower_bound": {
+          "place": 12,
+          "cohort_size": 27
+        },
+        "blocks_mined": {
+          "place": 10,
+          "cohort_size": 22
+        },
+        "items_crafted": {
+          "place": 11,
+          "cohort_size": 18
+        },
+        "mob_kills": {
+          "place": 15,
+          "cohort_size": 22
+        },
+        "vanilla_achievements": {
+          "place": 12,
+          "cohort_size": 29
+        }
+      }
     },
     "kagehime777": {
       "nickname": "KageHime777",
@@ -894,16 +1169,40 @@
           "id": "minecraft:adventure/kill_a_mob"
         }
       ],
-      "time_rank": null,
-      "category_ranks": {}
+      "time_rank": {
+        "place": 16,
+        "cohort_size": 29
+      },
+      "category_ranks": {
+        "play_time_seconds": {
+          "place": 16,
+          "cohort_size": 29
+        },
+        "distance_km_lower_bound": {
+          "place": 21,
+          "cohort_size": 27
+        },
+        "blocks_mined": {
+          "place": 19,
+          "cohort_size": 22
+        },
+        "mob_kills": {
+          "place": 21,
+          "cohort_size": 22
+        },
+        "vanilla_achievements": {
+          "place": 21,
+          "cohort_size": 29
+        }
+      }
     },
     "adspack": {
       "nickname": "Adspack",
-      "play_time_seconds": 7510.9,
+      "play_time_seconds": 8102.05,
       "play_time_includes_afk": true,
-      "distance_km_lower_bound": 9.07728,
-      "blocks_mined": 1883,
-      "items_crafted": 374,
+      "distance_km_lower_bound": 9.68634,
+      "blocks_mined": 2345,
+      "items_crafted": 375,
       "mob_kills": 14,
       "vanilla_achievements": 5,
       "biome_criteria_count": 9,
@@ -924,7 +1223,7 @@
         ],
         "shape": "orbit"
       },
-      "narrative": "В сохранённых счётчиках — почти две тысячи добытых блоков и достижение за вход в Нижний мир. Даже короткий отрезок может быть насыщенным.",
+      "narrative": "В сохранённых счётчиках свыше 2 300 добытых блоков, а среди достижений есть вход в Нижний мир.",
       "achievement_memories": [
         {
           "kind": "first_saved_season_achievement",
@@ -939,8 +1238,36 @@
           "id": "minecraft:adventure/sleep_in_bed"
         }
       ],
-      "time_rank": null,
-      "category_ranks": {}
+      "time_rank": {
+        "place": 17,
+        "cohort_size": 29
+      },
+      "category_ranks": {
+        "play_time_seconds": {
+          "place": 17,
+          "cohort_size": 29
+        },
+        "distance_km_lower_bound": {
+          "place": 15,
+          "cohort_size": 27
+        },
+        "blocks_mined": {
+          "place": 9,
+          "cohort_size": 22
+        },
+        "items_crafted": {
+          "place": 12,
+          "cohort_size": 18
+        },
+        "mob_kills": {
+          "place": 17,
+          "cohort_size": 22
+        },
+        "vanilla_achievements": {
+          "place": 16,
+          "cohort_size": 29
+        }
+      }
     },
     "greyrook": {
       "nickname": "GreyRook",
@@ -984,8 +1311,36 @@
           "id": "minecraft:story/mine_stone"
         }
       ],
-      "time_rank": null,
-      "category_ranks": {}
+      "time_rank": {
+        "place": 18,
+        "cohort_size": 29
+      },
+      "category_ranks": {
+        "play_time_seconds": {
+          "place": 18,
+          "cohort_size": 29
+        },
+        "distance_km_lower_bound": {
+          "place": 20,
+          "cohort_size": 27
+        },
+        "blocks_mined": {
+          "place": 16,
+          "cohort_size": 22
+        },
+        "items_crafted": {
+          "place": 18,
+          "cohort_size": 18
+        },
+        "mob_kills": {
+          "place": 18,
+          "cohort_size": 22
+        },
+        "vanilla_achievements": {
+          "place": 15,
+          "cohort_size": 29
+        }
+      }
     },
     "kagehim": {
       "nickname": "KageHim",
@@ -1028,8 +1383,28 @@
           "id": "minecraft:adventure/shoot_arrow"
         }
       ],
-      "time_rank": null,
-      "category_ranks": {}
+      "time_rank": {
+        "place": 20,
+        "cohort_size": 29
+      },
+      "category_ranks": {
+        "play_time_seconds": {
+          "place": 20,
+          "cohort_size": 29
+        },
+        "distance_km_lower_bound": {
+          "place": 19,
+          "cohort_size": 27
+        },
+        "blocks_mined": {
+          "place": 20,
+          "cohort_size": 22
+        },
+        "vanilla_achievements": {
+          "place": 19,
+          "cohort_size": 29
+        }
+      }
     },
     "fortex": {
       "nickname": "Fortex",
@@ -1073,8 +1448,36 @@
           "id": "minecraft:husbandry/tame_an_animal"
         }
       ],
-      "time_rank": null,
-      "category_ranks": {}
+      "time_rank": {
+        "place": 21,
+        "cohort_size": 29
+      },
+      "category_ranks": {
+        "play_time_seconds": {
+          "place": 21,
+          "cohort_size": 29
+        },
+        "distance_km_lower_bound": {
+          "place": 18,
+          "cohort_size": 27
+        },
+        "blocks_mined": {
+          "place": 18,
+          "cohort_size": 22
+        },
+        "items_crafted": {
+          "place": 16,
+          "cohort_size": 18
+        },
+        "mob_kills": {
+          "place": 20,
+          "cohort_size": 22
+        },
+        "vanilla_achievements": {
+          "place": 20,
+          "cohort_size": 29
+        }
+      }
     },
     "vikc": {
       "nickname": "Vikc",
@@ -1113,8 +1516,24 @@
           "id": "minecraft:story/enter_the_nether"
         }
       ],
-      "time_rank": null,
-      "category_ranks": {}
+      "time_rank": {
+        "place": 25,
+        "cohort_size": 29
+      },
+      "category_ranks": {
+        "play_time_seconds": {
+          "place": 25,
+          "cohort_size": 29
+        },
+        "distance_km_lower_bound": {
+          "place": 22,
+          "cohort_size": 27
+        },
+        "vanilla_achievements": {
+          "place": 21,
+          "cohort_size": 29
+        }
+      }
     }
   },
   "ranking_policy": {
@@ -1129,27 +1548,27 @@
   "leaderboards": {
     "play_time_seconds": {
       "unit": "seconds",
-      "cohort_size": 27,
+      "cohort_size": 29,
       "entries": [
         {
           "place": 1,
-          "nickname": "TANK_2228",
-          "value": 337127.35
+          "nickname": "Rafny",
+          "value": 468702.85
         },
         {
           "place": 2,
-          "nickname": "Rafny",
-          "value": 289124.75
+          "nickname": "TANK_2228",
+          "value": 459530.8
         },
         {
           "place": 3,
           "nickname": "DUD36",
-          "value": 287166.65
+          "value": 308531.9
         },
         {
           "place": 4,
           "nickname": "Krean_SeaVladika",
-          "value": 270325.2
+          "value": 285913.35
         },
         {
           "place": 5,
@@ -1160,79 +1579,79 @@
     },
     "distance_km_lower_bound": {
       "unit": "km",
-      "cohort_size": 26,
+      "cohort_size": 27,
       "entries": [
         {
           "place": 1,
-          "nickname": "TANK_2228",
-          "value": 260.85045
+          "nickname": "Rafny",
+          "value": 369.74106
         },
         {
           "place": 2,
-          "nickname": "DUD36",
-          "value": 225.68825
+          "nickname": "TANK_2228",
+          "value": 287.63756
         },
         {
           "place": 3,
-          "nickname": "Rafny",
-          "value": 223.0614
+          "nickname": "DUD36",
+          "value": 242.73762
         },
         {
           "place": 4,
           "nickname": "MrGudwich",
-          "value": 151.70568
+          "value": 152.0647
         },
         {
           "place": 5,
           "nickname": "KoqpeSMolokom",
-          "value": 101.46223
+          "value": 115.12577
         }
       ]
     },
     "blocks_mined": {
       "unit": "blocks",
-      "cohort_size": 21,
+      "cohort_size": 22,
       "entries": [
         {
           "place": 1,
           "nickname": "Rafny",
-          "value": 45895
+          "value": 80990
         },
         {
           "place": 2,
-          "nickname": "TANK_2228",
-          "value": 22535
+          "nickname": "SmailTS",
+          "value": 33863
         },
         {
           "place": 3,
-          "nickname": "DUD36",
-          "value": 21350
+          "nickname": "TANK_2228",
+          "value": 24545
         },
         {
           "place": 4,
-          "nickname": "SmailTS",
-          "value": 19745
+          "nickname": "DUD36",
+          "value": 22111
         },
         {
           "place": 5,
           "nickname": "MrGudwich",
-          "value": 15832
+          "value": 15834
         }
       ]
     },
     "items_crafted": {
       "unit": "items",
-      "cohort_size": 17,
+      "cohort_size": 18,
       "entries": [
         {
           "place": 1,
           "nickname": "Rafny",
-          "value": 36102
+          "value": 62095
         },
         {
           "place": 2,
           "nickname": "SmailTS",
-          "value": 14530
+          "value": 19385
         },
         {
           "place": 3,
@@ -1242,57 +1661,57 @@
         {
           "place": 4,
           "nickname": "TANK_2228",
-          "value": 11167
+          "value": 13407
         },
         {
           "place": 5,
           "nickname": "DUD36",
-          "value": 10769
+          "value": 10908
         }
       ]
     },
     "mob_kills": {
       "unit": "entities",
-      "cohort_size": 21,
+      "cohort_size": 22,
       "entries": [
         {
           "place": 1,
           "nickname": "Rafny",
-          "value": 920
+          "value": 1322
         },
         {
           "place": 2,
           "nickname": "TANK_2228",
-          "value": 852
+          "value": 928
         },
         {
           "place": 3,
           "nickname": "DUD36",
-          "value": 704
+          "value": 758
         },
         {
           "place": 4,
           "nickname": "Krean_SeaVladika",
-          "value": 645
+          "value": 649
         },
         {
           "place": 5,
           "nickname": "SmailTS",
-          "value": 390
+          "value": 539
         }
       ]
     },
     "vanilla_achievements": {
       "unit": "achievements",
-      "cohort_size": 27,
+      "cohort_size": 29,
       "entries": [
         {
           "place": 1,
           "nickname": "Rafny",
-          "value": 31
+          "value": 33
         },
         {
-          "place": 1,
+          "place": 2,
           "nickname": "TANK_2228",
           "value": 31
         },
@@ -1307,9 +1726,9 @@
           "value": 28
         },
         {
-          "place": 5,
+          "place": 3,
           "nickname": "SmailTS",
-          "value": 26
+          "value": 28
         }
       ]
     }
